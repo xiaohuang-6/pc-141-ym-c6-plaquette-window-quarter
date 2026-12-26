@@ -1,0 +1,11 @@
+[PASS] 1. Symbolic/exact quaternion action, same-color Hessian, Bianchi, Delta 1a
+[PASS] 2. Reverse-order local-tree eqs (13)-(15), D J=0, root-shift (116 edges)
+[PASS] 3. Exact odd site reflection & Psi_tilde rewrite (54 sites)
+[PASS] 4. Exact 4D Hodge complex, ||Pi delta_p||^2=255/512, cross-kernel diff=0
+[PASS] 5. Anisotropic strip (2401 sites, 114430 edges) & 1+2zeta(3)<4
+[PASS] 6. 90-dps Arb Maxwell D, D/8!, moments k=0..8, exact subleading c2=5 (2c2=10)
+[PASS] 7. Exact rational bootstrap: S0=4 (1/7), S1=16 (2/9), S2=33 (1/4), S3=32 (2/7)
+[PASS] 8. Manifest SHA-256 verification (present=True, files=8)
+[PASS] 9. data/certificates.json exact match
+SUMMARY_JSON={"block": "YM-C6", "bp_at_m1_exp": "8/9", "claim_type": "partial_result", "cov_subleading_2c2": 10, "manifest_files_checked": 8, "maxwell_subleading_c2": 5, "odd_refl_sites": 54, "problem": "PC-000141", "reverse_tree_edges": 116, "rp_at_m2_exp": "1", "stage0_checks": 4, "stage1_checks": 16, "stage2_thm1_checks": 33, "stage3_thm2_checks": 32, "strip_edges_checked": 114430, "strip_sites_checked": 2401, "tamper_tests_rejected": "16/16", "thm1_one_plaq_rem": "O(beta_W^(-1))", "thm1_theta": "1/4", "thm1_window_threshold": "beta_W >= B(u,v) n^4", "thm2_theta": "2/7", "z4_pi_norm2": "255/512", "z6_sep3_diff": "0"}
+ALL_CHECKS_PASSED (arb_dps=90, elapsed_note=ok)

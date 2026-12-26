@@ -1,0 +1,14 @@
+{
+  "block": "YM-C6",
+  "files": {
+    "LICENSE": "0c7014c868e88b12f864dfa7e59f145a3b3ceb822ad520a43ff259eaf636a256",
+    "README.md": "92fe7bc28e6139b111b72695f0a1db2a67ea92d48c56791c496d7f5816354bb8",
+    "data/certificates.json": "50e270d7fcb3f3a408f9127c4709cba644d288a64738e306d14853c5125be4dc",
+    "log.md": "8927eccb132a96ba4bfc32865768c1de7879a091797f2c88ef79d81a3134e499",
+    "proof.md": "f4e448157099df04fa5df085c2f771f6ddfa34f959af417bf620713c6506363f",
+    "trace/events.jsonl": "132fa4eaf3483ac940553f2d0b64fad949305b5c0c8370da8d2b145798acfa11",
+    "verify.py": "da45d3340739f0bdc32c135b424f11e12e8bc98e97cb889ecebbb8337b52f973",
+    "verify.sh": "68b61432294f81fd4073b797e05c9e8c3f2321913ba0c9250c8d8ced277e3f26"
+  },
+  "problem": "PC-000141"
+}

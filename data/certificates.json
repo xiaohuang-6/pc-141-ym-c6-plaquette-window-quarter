@@ -1,0 +1,26 @@
+{
+  "D_90d_prefix": "[0.01539897338202650278372917 +/- 4.91e-27]",
+  "D_over_8fact_90d_prefix": "[3.819189826891493745964577e-7 +/- 1.09e-32]",
+  "block": "YM-C6",
+  "claim_type": "partial_result",
+  "cov_subleading_2c2": 10,
+  "line_bound_90d_prefix": "[3.4041138063191885708 +/- 5.26e-22]",
+  "maxwell_subleading_c2": 5,
+  "odd_refl_sites": 54,
+  "problem": "PC-000141",
+  "reverse_tree_edges": 116,
+  "stage_counts": {
+    "stage0": 4,
+    "stage1": 16,
+    "stage2_thm1": 33,
+    "stage3_thm2": 32
+  },
+  "strip_edges": 114430,
+  "strip_sites": 2401,
+  "thm1_one_plaq_rem_exp": "1",
+  "thm1_theta": "1/4",
+  "thm1_threshold_exp": "4",
+  "thm2_theta": "2/7",
+  "z4_pi_norm2": "255/512",
+  "z6_sep3_diff": "0"
+}
